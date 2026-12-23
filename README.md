@@ -19,10 +19,13 @@ A Python CLI workout tracker that converts natural-language exercise description
 
 2. Install dependencies:
    ```bash
-   pip install requests python-dotenv
+   pip install -r requirements.txt
    ```
 
-3. Create a `.env` file in the project root:
+3. Copy `.env.example` to `.env` and fill in your credentials:
+   ```bash
+   cp .env.example .env
+   ```
    ```env
    X_APP_ID=your_app_id
    X_APP_KEY=your_app_key

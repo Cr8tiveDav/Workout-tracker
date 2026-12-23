@@ -17,7 +17,11 @@ headers = {
     "x-app-key": x_app_key,
 }
 
-query = input("Tell me which exercise you did? ")
+query = input("Tell me which exercise you did? ").strip()
+if not query:
+    print("No exercise entered. Exiting.")
+    raise SystemExit(1)
+
 body = {
     "query": query,
 }
